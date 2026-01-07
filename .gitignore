@@ -1,0 +1,20 @@
+# Neovim이 작업 중 생성하는 임시 파일들
+*.swp
+*.swo
+*.swn
+*.swm
+
+# 커서 위치, 마크, 명령 기록 등이 저장되는 파일
+shada/
+.netrwhist
+
+# 되돌리기(Undo) 기록 폴더 (설정해둔 경우)
+undo/
+undodir/
+
+# 로그 파일
+*.log
+
+# (선택) 로컬 전용 설정 파일 (만약 사용하신다면)
+.nvim.lua
+.nvimrc
